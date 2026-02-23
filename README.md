@@ -1,1 +1,1 @@
-[![Portfolio Preview](https://github.com/user-attachments/assets/117dfedf-d7cf-41a2-9d2c-66eba900e80f)](https://aidanquach.dev/)
+[![Portfolio Preview](https://github.com/user-attachments/assets/e11d14ff-140d-46b4-9442-65dab0fd9e4f)](https://aidanquach.dev/)
